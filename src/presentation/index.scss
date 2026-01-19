@@ -1,0 +1,11 @@
+@import url('./shared/styles/fonts.scss');
+@import url('./shared/styles/reset.scss');
+
+  
+  .welcome-text {
+    font-size: 3rem;
+    color:#CC0101;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-wrap: wrap;
+  }

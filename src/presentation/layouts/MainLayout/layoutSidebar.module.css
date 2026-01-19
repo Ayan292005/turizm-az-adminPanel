@@ -1,0 +1,36 @@
+.sidebar {
+    width: 20vw;
+    min-width: 180px;
+    height: 100dvh;
+    border-right: 1px solid gainsboro;
+    background-color: rgb(252, 252, 252);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+}
+
+.cont {
+    width: 20vw;
+    min-width: 200px;
+    height: 100dvh;
+}
+
+.list,
+.list-item,
+.navlink {
+    width: 100%;
+}
+
+.navlink button {
+    width: 100%;
+    justify-content: start;
+    padding: 10px;
+}
+
+.userBtn:hover {
+    border-color: black !important;
+    color: #333 !important;
+}

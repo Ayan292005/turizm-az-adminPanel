@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cardForm {
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
+    /* padding: 20px; */
+    background-color: white;
+    width: 450px;
+
+}
+
+.cardFormInput {
+    padding: 7px;
+}
+
+.title {
+    text-align: center;
+}
+
+.title,
+.label {
+    font-size: 17px;
+    font-family: "Work Sans", sans-serif;
+}
+
+.title {
+    font-size: 20px;
+}

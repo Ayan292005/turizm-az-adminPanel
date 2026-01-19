@@ -1,0 +1,34 @@
+import { MutateTourHotelDto } from '@infrastructure/dtos/hotels/MutateTourHotelDto.ts';
+import { CurrencyEnum } from '@infrastructure/enums/CurrencyEnum.ts';
+import { TourTypeEnum } from '@infrastructure/enums/TourTypeEnum.ts';
+import { Dayjs } from 'dayjs';
+
+export type MutateTourFormDto = {
+  tourNameAz: string;
+  tourNameEn: string;
+  tourNameRu: string;
+  descriptionAz: string;
+  descriptionEn: string;
+  descriptionRu: string;
+  startDate: Dayjs;
+  endDate: Dayjs;
+  tourMap?: string;
+  country: string;
+  city: string;
+  tourPrimaryImage: string;
+  tourImages: string[];
+  isHot: boolean;
+  isAirTicketIncluded: boolean;
+  currency: CurrencyEnum;
+  price: number;
+  duration: number;
+  tourType: TourTypeEnum;
+  includedServicesAz: string[];
+  includedServicesEn: string[];
+  includedServicesRu: string[];
+  tagsEn: string[];
+  tagsAz: string[];
+  tagsRu: string[];
+  directionId: string;
+  tourHotels: MutateTourHotelDto[];
+};

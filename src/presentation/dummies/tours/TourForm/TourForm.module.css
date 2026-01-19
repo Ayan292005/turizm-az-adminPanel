@@ -1,0 +1,7 @@
+.form{
+    display: flex;
+    gap: 20px;
+}
+.form input{
+    width: 300px;
+}
